@@ -1,0 +1,308 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+/*Header part Start*/
+#HeaderPart{
+    top: 0;
+    left: o;
+    position: fixed;
+    padding-top: 20px;
+    width: 100%;
+}
+.logowithmanu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.manu{
+    display: flex;
+    align-items: center;
+}
+.manu ul{
+    display: flex;
+    align-items: center;
+}
+.manu ul li a{
+    padding: 0 25px;
+    font-size: 20px;
+    color: #474747;
+}
+.manu .btn{
+    padding: 15px 25px;
+    background-color: #fd6e0a;
+    border-radius: 5px;
+    margin-left: 20px;
+    color: white;
+    font-weight: 700;
+}
+/*Header part End*/
+
+/*Banner part Start*/
+
+#BannerPart{
+    background: url(../Images/Group\ 3988.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 297px;
+    padding-bottom: 184px;
+}
+.bannercontent{
+    height: 356px;
+    width: 585px;
+}
+.bannercontent h3{
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+}
+.bannercontent h1{
+    font-size: 85px;
+    font-weight: 700;
+    color: #181818;
+    padding-top: 10px;
+}
+.bannercontent p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #757575;
+    padding-top: 15px;
+}
+.bannerbtn a{
+    background-color: #FD6E0A;
+    padding: 15px 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+    color: white;
+    font-weight: 700;
+    border-radius: 5px;
+}
+.bannerbtn a i{
+    margin-right: 10px;
+}
+.bannerbtn .contact{
+    background-color: #fff;
+    color: #FD6E0A;
+    border:2px solid #FD6E0A;
+}
+/*Banner part End*/
+
+/*AboutPart part Start*/
+#AboutPart{
+    padding: 140px 0;
+}
+.aboutbox{
+    background-color: #E8ECEA;
+    text-align: center;
+    padding: 120px;
+    border-radius: 20px;
+    line-height: 25px;
+}
+.aboutbox .abouttext h2{
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 28px;
+}
+.aboutflex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+/*AboutPart part End*/
+
+/*Service part Start*/
+.servicetext{
+    text-align: center;
+}
+.servicetext h2{
+    font-weight: 700;
+    font-size: 28px;
+}
+.servicetext p{
+    line-height: 30px;
+    padding-top: 30px;
+    width: 800px;
+    margin: 0 auto;
+}
+.servicecart{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+.serviceitem{
+    width: 23%;
+    background-color: #D4D4D4;
+    margin-top: 30px;
+    height: 350px;
+    padding: 30px;
+    border-radius: 10px;
+}
+.serviceitemtext{
+    padding-top: 20px;
+    width: 200px;
+    height: 240px;
+}
+.serviceitemtext p{
+    padding-top: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    font-size: 16px;
+}
+/*Service part End*/
+
+/*Resume part Start*/
+.resumebox{
+    color: #474747;
+}
+.resumebox a{
+    display: inline-block;
+    margin: 0 auto;
+}
+.resumebox h2{
+    padding: 113px 0;
+    text-align: center;
+    font-size: 35px;
+}
+.resumeflex{
+    display: flex;
+    justify-content: space-between;
+}
+.resumeflexone h3{
+    padding-bottom: 15px;
+    font-weight: 700;
+    font-size: 30px;
+}
+.resumeflextwo h3{
+    padding-bottom: 15px;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.partone{
+    height: 175px;
+    width: 511px;
+    border-bottom: 2px solid #D1D1D1;
+    padding: 20px 0;
+    line-height: 20px;
+}
+.part2{
+    height: 175px;
+    width: 511px;
+    padding: 30px 0;
+    line-height: 20px;
+}
+.partone h4{
+    font-size: 24px;
+    font-weight: 700;
+}
+.partone h5{
+    font-size: 20px;
+    font-weight: 600;
+    color: #757575;
+    padding-bottom: 20px;
+}
+.partone h4,h5{
+    padding: 5px 0;
+}
+.part2 h4{
+    font-size: 24px;
+    font-weight: 700;
+}
+.part2 h5{
+    font-size: 20px;
+    font-weight: 600;
+    color: #757575;
+    padding-bottom: 20px;
+}
+.part2 h4,h5{
+    padding: 5px 0;
+}
+.resumebtn{
+    text-align: center;
+    margin-top: 20px;
+}
+.resumebtn a{
+    background-color: #FD6E0A;
+    padding: 15px 25px;
+    margin-top: 20px;
+    margin-right: 10px;
+    color: white;
+    font-weight: 700;
+    border-radius: 5px;
+    display: inline-block;
+}
+.resumebtn a i{
+    margin-right: 10px;
+}
+/*Resume part End*/
+
+/*Banner part Start*/
+#Footerpart{
+    background-color: #FFF8F3;
+    margin-top: 120px;
+    height: 780px;
+}
+.footerflex{
+    display: flex;
+    justify-content: space-between;
+    padding: 130px 0;
+}
+.left{
+    width: 50%;
+}
+.left h3{
+    font-size: 35px;
+    font-weight: 700;
+    padding: 30px 0;
+}
+.left p{
+    font-size: 16px;
+    font-weight: 400;
+    padding-bottom: 30px;
+    width: 540px;
+    line-height: 30px;
+}
+.right{
+    width: 50%;
+}
+.right h3{
+    font-size: 35px;
+    font-weight: 700;
+    padding: 30px 0;
+}
+.Myinput{
+    width: 461px;
+    border: none;
+    margin: 10px 0;
+    border-radius: 5px;
+    padding: 25px;
+    font-size: 16px;
+    display: block;
+}
+.Mybtn{
+    background-color: #FD6E0A;
+    padding: 15px 35px;
+    border-radius: 5px;
+    border: none;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    margin-top: 10px;
+}
+/*Banner part End*/
+
